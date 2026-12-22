@@ -16,6 +16,6 @@
     "test": "node --test test/**/*.test.js"
   },
   "dependencies": {
-    "fast-check": "^4.10.2"
+    "fast-check": "^5.0.1"
   }
 }
